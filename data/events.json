@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:17:43+00:00",
+  "generated_at": "2026-11-30T15:17:59+00:00",
   "timezone": "Europe/Warsaw",
   "window_days": 14,
   "sources": {
@@ -9,46 +9,6 @@
     "api_football": "übersprungen: kein API_FOOTBALL_KEY gesetzt"
   },
   "events": [
-    {
-      "id": "motogp-2026-11-29-walencja",
-      "sport": "motogp",
-      "competition": "MotoGP",
-      "title": "Walencja — wyścig",
-      "date": "2026-11-29",
-      "start": "2026-11-29T14:00:00+01:00",
-      "venue": "Circuit Ricardo Tormo, Walencja (ESP)",
-      "country": "ES",
-      "poland": false,
-      "channels": [
-        "Polsat Sport Premium 2",
-        "Super Polsat"
-      ],
-      "online": [
-        "Polsat Box Go",
-        "polsatsport.pl"
-      ],
-      "note": null
-    },
-    {
-      "id": "skoki-2026-11-29-kuusamo",
-      "sport": "skoki",
-      "competition": "Puchar Świata",
-      "title": "Kuusamo — konkurs indywidualny",
-      "date": "2026-11-29",
-      "start": "2026-11-29T14:20:00+01:00",
-      "venue": "Finlandia",
-      "country": "FI",
-      "poland": false,
-      "channels": [
-        "Eurosport 1",
-        "TVN"
-      ],
-      "online": [
-        "Player",
-        "HBO Max"
-      ],
-      "note": null
-    },
     {
       "id": "skoki-2026-12-05-wisla",
       "sport": "skoki",
