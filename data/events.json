@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:09:53+00:00",
+  "generated_at": "2026-12-05T13:15:38+00:00",
   "timezone": "Europe/Warsaw",
   "window_days": 14,
   "sources": {
@@ -100,6 +100,26 @@
       "start": "2026-12-13T15:30:00+01:00",
       "venue": "Niemcy",
       "country": "DE",
+      "poland": false,
+      "channels": [
+        "Eurosport 1",
+        "TVN"
+      ],
+      "online": [
+        "Player",
+        "HBO Max"
+      ],
+      "note": null
+    },
+    {
+      "id": "skoki-2026-12-19-engelberg",
+      "sport": "skoki",
+      "competition": "Puchar Świata",
+      "title": "Engelberg — konkurs indywidualny",
+      "date": "2026-12-19",
+      "start": "2026-12-19T16:00:00+01:00",
+      "venue": "Szwajcaria",
+      "country": "CH",
       "poland": false,
       "channels": [
         "Eurosport 1",
