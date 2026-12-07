@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:22:23+00:00",
+  "generated_at": "2026-12-07T15:08:13+00:00",
   "timezone": "Europe/Warsaw",
   "window_days": 14,
   "sources": {
@@ -9,27 +9,6 @@
     "api_football": "übersprungen: kein API_FOOTBALL_KEY gesetzt"
   },
   "events": [
-    {
-      "id": "skoki-2026-12-06-wisla",
-      "sport": "skoki",
-      "competition": "Puchar Świata",
-      "title": "Wisła — konkurs indywidualny",
-      "date": "2026-12-06",
-      "start": "2026-12-06T15:40:00+01:00",
-      "venue": "Polska",
-      "country": "PL",
-      "poland": false,
-      "channels": [
-        "Eurosport 1",
-        "TVN",
-        "TVP"
-      ],
-      "online": [
-        "Player",
-        "HBO Max"
-      ],
-      "note": null
-    },
     {
       "id": "skoki-2026-12-11-titisee-neustadt",
       "sport": "skoki",
