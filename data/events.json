@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:47:03+00:00",
+  "generated_at": "2026-12-12T19:33:39+00:00",
   "timezone": "Europe/Warsaw",
   "window_days": 14,
   "sources": {
@@ -9,26 +9,6 @@
     "api_football": "übersprungen: kein API_FOOTBALL_KEY gesetzt"
   },
   "events": [
-    {
-      "id": "skoki-2026-12-11-titisee-neustadt",
-      "sport": "skoki",
-      "competition": "Puchar Świata",
-      "title": "Titisee-Neustadt — konkurs drużynowy",
-      "date": "2026-12-11",
-      "start": "2026-12-11T16:10:00+01:00",
-      "venue": "Niemcy",
-      "country": "DE",
-      "poland": false,
-      "channels": [
-        "Eurosport 1",
-        "TVN"
-      ],
-      "online": [
-        "Player",
-        "HBO Max"
-      ],
-      "note": null
-    },
     {
       "id": "skoki-2026-12-12-titisee-neustadt",
       "sport": "skoki",
