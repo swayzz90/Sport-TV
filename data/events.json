@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:45:15+00:00",
+  "generated_at": "2026-12-16T00:17:02+00:00",
   "timezone": "Europe/Warsaw",
   "window_days": 14,
   "sources": {
@@ -38,6 +38,26 @@
       "start": "2026-12-20T16:00:00+01:00",
       "venue": "Szwajcaria",
       "country": "CH",
+      "poland": false,
+      "channels": [
+        "Eurosport 1",
+        "TVN"
+      ],
+      "online": [
+        "Player",
+        "HBO Max"
+      ],
+      "note": null
+    },
+    {
+      "id": "skoki-2026-12-29-oberstdorf",
+      "sport": "skoki",
+      "competition": "Turniej Czterech Skoczni",
+      "title": "Oberstdorf — konkurs indywidualny",
+      "date": "2026-12-29",
+      "start": "2026-12-29T16:30:00+01:00",
+      "venue": "Niemcy",
+      "country": "DE",
       "poland": false,
       "channels": [
         "Eurosport 1",
