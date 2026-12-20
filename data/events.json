@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:59:23+00:00",
+  "generated_at": "2026-12-20T10:04:14+00:00",
   "timezone": "Europe/Warsaw",
   "window_days": 14,
   "sources": {
@@ -9,26 +9,6 @@
     "api_football": "übersprungen: kein API_FOOTBALL_KEY gesetzt"
   },
   "events": [
-    {
-      "id": "skoki-2026-12-19-engelberg",
-      "sport": "skoki",
-      "competition": "Puchar Świata",
-      "title": "Engelberg — konkurs indywidualny",
-      "date": "2026-12-19",
-      "start": "2026-12-19T16:00:00+01:00",
-      "venue": "Szwajcaria",
-      "country": "CH",
-      "poland": false,
-      "channels": [
-        "Eurosport 1",
-        "TVN"
-      ],
-      "online": [
-        "Player",
-        "HBO Max"
-      ],
-      "note": null
-    },
     {
       "id": "skoki-2026-12-20-engelberg",
       "sport": "skoki",
@@ -78,6 +58,26 @@
       "start": "2027-01-01T16:30:00+01:00",
       "venue": "Niemcy",
       "country": "DE",
+      "poland": false,
+      "channels": [
+        "Eurosport 1",
+        "TVN"
+      ],
+      "online": [
+        "Player",
+        "HBO Max"
+      ],
+      "note": null
+    },
+    {
+      "id": "skoki-2027-01-03-innsbruck",
+      "sport": "skoki",
+      "competition": "Turniej Czterech Skoczni",
+      "title": "Innsbruck — konkurs indywidualny",
+      "date": "2027-01-03",
+      "start": "2027-01-03T16:30:00+01:00",
+      "venue": "Austria",
+      "country": "AT",
       "poland": false,
       "channels": [
         "Eurosport 1",
