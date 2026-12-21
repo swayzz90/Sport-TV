@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:04:14+00:00",
+  "generated_at": "2026-12-21T11:44:03+00:00",
   "timezone": "Europe/Warsaw",
   "window_days": 14,
   "sources": {
@@ -9,26 +9,6 @@
     "api_football": "übersprungen: kein API_FOOTBALL_KEY gesetzt"
   },
   "events": [
-    {
-      "id": "skoki-2026-12-20-engelberg",
-      "sport": "skoki",
-      "competition": "Puchar Świata",
-      "title": "Engelberg — konkurs indywidualny",
-      "date": "2026-12-20",
-      "start": "2026-12-20T16:00:00+01:00",
-      "venue": "Szwajcaria",
-      "country": "CH",
-      "poland": false,
-      "channels": [
-        "Eurosport 1",
-        "TVN"
-      ],
-      "online": [
-        "Player",
-        "HBO Max"
-      ],
-      "note": null
-    },
     {
       "id": "skoki-2026-12-29-oberstdorf",
       "sport": "skoki",
