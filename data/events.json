@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:43:02+00:00",
+  "generated_at": "2027-01-02T11:23:58+00:00",
   "timezone": "Europe/Warsaw",
   "window_days": 14,
   "sources": {
@@ -9,26 +9,6 @@
     "api_football": "übersprungen: kein API_FOOTBALL_KEY gesetzt"
   },
   "events": [
-    {
-      "id": "skoki-2027-01-01-garmisch-partenkirchen",
-      "sport": "skoki",
-      "competition": "Turniej Czterech Skoczni",
-      "title": "Garmisch-Partenkirchen — konkurs indywidualny",
-      "date": "2027-01-01",
-      "start": "2027-01-01T16:30:00+01:00",
-      "venue": "Niemcy",
-      "country": "DE",
-      "poland": false,
-      "channels": [
-        "Eurosport 1",
-        "TVN"
-      ],
-      "online": [
-        "Player",
-        "HBO Max"
-      ],
-      "note": null
-    },
     {
       "id": "skoki-2027-01-03-innsbruck",
       "sport": "skoki",
@@ -62,6 +42,27 @@
       "channels": [
         "Eurosport 1",
         "TVN"
+      ],
+      "online": [
+        "Player",
+        "HBO Max"
+      ],
+      "note": null
+    },
+    {
+      "id": "skoki-2027-01-16-zakopane",
+      "sport": "skoki",
+      "competition": "Puchar Świata",
+      "title": "Zakopane — konkurs drużynowy",
+      "date": "2027-01-16",
+      "start": null,
+      "venue": "Polska",
+      "country": "PL",
+      "poland": false,
+      "channels": [
+        "Eurosport 1",
+        "TVN",
+        "TVP"
       ],
       "online": [
         "Player",
